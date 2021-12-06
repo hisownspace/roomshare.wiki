@@ -38,7 +38,7 @@
 | checkIn     | date      | not null              |
 | checkOut    | date      | not null              |
 
-* `userId` references `users` table
+* `renterId` references `users` table
 * `ownerId` references `users` table
 * `roomId` references `users` table
 
