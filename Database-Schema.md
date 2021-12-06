@@ -17,10 +17,10 @@
 | id          | int       | not null, primary key |
 | ownerId     | int       | not null, foreign key |
 | imageUrl    | string    | not null              |
-| amenities   | string    | not null              |
+| amenities   | string    |                       |
 | city        | string    | not null              |
-| state       | string    | not null              |
-| zip         | string    | not null              |
+| state       | string    |                       |
+| zip         | string    |                       |
 | country     | string    | not null              |
 | address     | string    | not null              |
 
