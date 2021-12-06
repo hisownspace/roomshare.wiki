@@ -31,7 +31,6 @@
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
-| ownerId     | int       | not null, foreign key |
 | renterId    | int       | not null, foreign key |
 | roomId      | int       | not null, foreign key |
 | guests      | int       | not null              |
