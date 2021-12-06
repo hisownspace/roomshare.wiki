@@ -16,7 +16,7 @@
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | ownerId     | int       | not null, foreign key |
-| imgUrl      | string    | not null              |
+| imageUrl    | string    | not null              |
 | amenities   | string    | not null              |
 | city        | string    | not null              |
 | state       | string    | not null              |
