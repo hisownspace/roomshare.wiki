@@ -40,7 +40,7 @@
 
 * `renterId` references `users` table
 * `ownerId` references `users` table
-* `roomId` references `users` table
+* `roomId` references `rooms` table
 
 ## Reviews 
 
