@@ -38,7 +38,6 @@
 | checkOut    | date      | not null              |
 
 * `renterId` references `users` table
-* `ownerId` references `users` table
 * `roomId` references `rooms` table
 
 ## Reviews 
